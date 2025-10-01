@@ -10,7 +10,7 @@
 
 ---
 
-## What to Look For
+### What to Look For
 
 - **Design patterns**: are they appropriate and consistent with the codebase?  
 - **API/contract changes**: backward compatibility and migration notes.  
@@ -23,7 +23,7 @@
 
 ---
 
-## How to Comment
+### How to Comment
 
 - Prefix each comment with one of: **Important, Question, Nitpick, Praise**.  
 - Focus on the code, not the author.  
@@ -32,7 +32,7 @@
 
 ---
 
-## Example Review Comments
+### Example Review Comments
 
 - **Important**: potential race condition in `X` function when called concurrently — suggest adding mutex or making operation idempotent.  
 - **Question**: what happens if the API returns `204`? Should we handle that explicitly?  
@@ -41,17 +41,11 @@
 
 ---
 
-## Outcome Expectations
+### Outcome Expectations
 
 - If nothing substantive to say on a tiny fix: reply **“LGTM”**.  
 - For non-trivial PRs: provide at least one substantive comment (design, bug, test).  
-- SMs ensure assigned reviewers respond promptly to avoid blocking teammates.  
-
----
-
-## Links
-
-- Code review best practices and past examples: *(refer to internal examples and external open-source reviews)*  
+- SMs ensure assigned reviewers respond promptly to avoid blocking teammates.   
 
  ## Agree on a communication protocol for handling complex merges or potential conflicts.
  - The person having making the pull request talks to the previous person and his reviewer to solve the merge conflicts.
