@@ -5,8 +5,7 @@
 - [ ] Comment on design and implementation (bugs, edge cases, integration).  
 - [ ] Ask clarifying questions where behavior or intent is unclear.  
 - [ ] Leave positive feedback for improvements or removals of hacks.  
-- [ ] Use one-word prefixes for comments: **Important, Question, Nitpick, Praise**.  
-- [ ] Reviews written in English.  
+- [ ] Use one-word prefixes for comments: **Important, Question, Nitpick, Praise**.   
 
 ---
 
@@ -45,7 +44,39 @@
 
 - If nothing substantive to say on a tiny fix: reply **“LGTM”**.  
 - For non-trivial PRs: provide at least one substantive comment (design, bug, test).  
-- SMs ensure assigned reviewers respond promptly to avoid blocking teammates.   
+- SMs ensure assigned reviewers respond promptly to avoid blocking teammates.  
+
+# Commit Message Template (Conventional Commits)
+
+<type>(<optional scope>): <short description>
+
+## --- Commit Message Guidelines ---
+### Subject line (above):
+ - Use imperative mood (e.g., "add", "fix", "update", not "added" or "fixed")
+ - Keep under 50 characters
+ - Do not capitalize the first word
+ - No period at the end
+
+### Examples:
+ - feat(auth): add JWT-based login
+ - fix(api): handle 204 responses correctly
+ - docs(readme): update installation instructions
+
+### Body (optional, below):
+ - Leave one blank line after subject
+ - Wrap text at 72 characters
+ - Explain the WHAT and WHY, not just HOW
+ - Provide context, reasoning, trade-offs, or references
+
+### Example:
+ - Added new authentication system using JWT.
+ - Tokens are generated and validated via middleware.
+ - This helps protect routes and improves security.
+
+### Footer (optional, below body):
+ - Reference issues, tasks, or breaking changes
+ - Format for issues: Closes #123, Related to #456
+ - For breaking changes, include a line starting with "BREAKING CHANGE:"
 
  ## Agree on a communication protocol for handling complex merges or potential conflicts.
  - The person having making the pull request talks to the previous person and his reviewer to solve the merge conflicts.
