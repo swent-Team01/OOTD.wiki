@@ -1,6 +1,7 @@
 **Authentication**:
 
 As a user, I want to log in using my Google accounts.
+
 As a user, I want to set my own username to be discovered by my friends, such that they can find me more easily.
 
 **Feed**:
