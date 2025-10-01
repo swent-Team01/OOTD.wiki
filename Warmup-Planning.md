@@ -4,7 +4,7 @@
  -- Template: 
 
  * Agree on a communication protocol for handling complex merges or potential conflicts.
- - The person having making the pull request talks to the previous person and his reviewer to solve the merge conflicts.
+ -- The person having making the pull request talks to the previous person and his reviewer to solve the merge conflicts.
 
  * Create branch naming conventions (e.g., feature/feature-name, bugfix/issue-number, etc.).
  - we do it how they suggest
