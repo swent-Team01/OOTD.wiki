@@ -1,5 +1,3 @@
-1. Define Process
-
  * Define a clear code review process and set expectations for what a good pull request should look like (see [these guidelines](https://github.com/swent-epfl/public/tree/main/project/README.md#code-reviews)).
  -- Template: 
 
