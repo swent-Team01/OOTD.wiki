@@ -1,0 +1,4 @@
+- Java 17 
+- Gradle 8.13.0
+- Android 15
+- SDK 35
