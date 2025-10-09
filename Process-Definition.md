@@ -89,6 +89,13 @@
  - Stand-up meetings(15 min - 30 min): Monday and Thursday at 21.00
  - On Thursday we talk mostly about what the Scrum Master is going to say 
  - Wednesday(3hrs): Work together 
+> * Every teammate demonstrates their feature for the current sprint
+> * Every teammate confirms that they were able to implement their task and indicate if they need help for finishing their task
+> * We collectively review our performance by filling out the team retrospective
+> * We collectively brainstorm tasks for the next sprint
+> * We all assign each other collective tasks 
+> * We all ensure that our task will be PR review by a teammate and that we have a task to PR review
+> * We use the remaining time to continue working on the current sprint. 
 
  # Each member should have a clear time budget for working on the project (see [this example](https://github.com/swent-epfl/public/tree/main/project/README.md#m1-and-m2)); discuss any exceptions.
  - 17 hrs of work - including all meetings - 12 hrs of independent work coding
