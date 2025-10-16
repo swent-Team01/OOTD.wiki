@@ -21,4 +21,4 @@ Below is the diagram of our architecture at the time of the first milestone M1 (
 <img width="1037" height="542" alt="Screenshot 2025-10-16 at 20 06 54" src="https://github.com/user-attachments/assets/76844511-2eaf-4177-aeec-55050e13fa68" />
 
 
-[Escalidraw](https://excalidraw.com/#room=6865124c29e8ec921503,zoRPDbzFGn37jQek7YM2ag) 
+[Escalidraw](https://excalidraw.com/#json=Ev5lbybklqR8mfD2yHDfy,XX1X2iP2-T5od7TwVNJ3cQ) 
