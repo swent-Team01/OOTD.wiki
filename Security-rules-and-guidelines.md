@@ -50,6 +50,8 @@ match /items/{itemId} {
 
 Here of course, the itemId is the unique identifier of the piece of data and items is just a placeholder for the name of the collection of the data you want to add. When doing the implementation, don't forget to change these two things.
 
+Remember that this is not set in stone, for example, for the outfit posts we have additional security rules such that if you are a friend of someone you can also see their posts in your feed. Take the above rules as guidelines.
+
 ### Debugging
 
 If you run into issues when modifying your tests to accomodate the security rules, remember that the **tests need to be changed to accomodate the security rules, not the other way around!** As such, here are some tips for debugging when things go wrong:
