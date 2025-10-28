@@ -1,7 +1,66 @@
 # PR Guidelines
 
+# Instructions for Reviewers
+- Read entire diff and commit messages.  
+- Comment according to _PR Checklist_ 
+- Ask clarifying questions where behavior or intent is unclear.  
+- Leave positive feedback for improvements or removals of hacks.  
+- Use one-word prefixes for comments: **Important, Question, Nitpick, Praise**.   
 
+---
 
+### PR Checklist: What to look for 
+#### Functional
+- [ ] Manual verification: Key flows and edge cases verified
+- [ ] Automated tests: Relevant unit/integration tests added or updated
+- [ ] CI: All checks pass
+
+#### Code Quality
+- [ ] Readability: Clear names, simple logic, no duplication 
+- [ ] Modularity: Small, single-purpose functions/components
+- [ ] Style: Linting and formatting OK
+
+#### Security & Data
+- [ ] Validation/authorization: Inputs validated and access checks present
+- [ ] Sensitive data: Stored/transmitted securely
+
+#### Commits & PR Hygiene
+- [ ] Commit messages: According to guideline for commits
+- [ ] PR description: According to template for PR 
+- [ ] Scope: Changes limited to the feature/bug
+
+#### Observability & Reliability
+- [ ] Error handling: Graceful failures and meaningful logs
+
+---
+
+### How to Comment
+
+- Prefix each comment with one of: **Important, Question, Nitpick, Praise**.  
+- Focus on the code, not the author.  
+- Give concrete suggestions or examples when recommending changes.  
+- If you approve with reservations, explain remaining concerns.  
+
+---
+
+### Example Review Comments
+
+- **Important**: potential race condition in `X` function when called concurrently — suggest adding mutex or making operation idempotent.  
+- **Question**: what happens if the API returns `204`? Should we handle that explicitly?  
+- **Nitpick**: consider renaming `foo` → `userCount` for clarity.  
+- **Praise**: nice removal of the legacy workaround in module `Y`.  
+
+---
+
+### Outcome Expectations
+
+- If nothing substantive to say on a tiny fix: reply **“LGTM”**.  
+- For non-trivial PRs: provide at least one substantive comment (design, bug, test).  
+- SMs ensure assigned reviewers respond promptly to avoid blocking teammates.  
+
+# Commit Message Template (Conventional Commits)
+
+<type>(<optional scope>): <short description>
 
 # Commit Message Guidelines
 ### Subject line (above):
