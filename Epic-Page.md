@@ -29,7 +29,7 @@ As a user, I want clicking a friend's post icon on the map to open that post's d
 
 
 ## Post Epic 
-**Introduction:** As a user, I want to post my photo and see my friends post. 
+**Introduction:** Provide user a flow on posting their photo and what they are wearing on the day they are posing it. 
 
 User Stories:
 
