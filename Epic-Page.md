@@ -31,8 +31,6 @@ As a user, I want clicking a friend's post icon on the map to open that post's d
 ## Post Epic 
 **Introduction:** Provide user a flow on posting their photo and what they are wearing on the day they are posing it. 
 
-User Stories:
-
 * **#1 Ability to post:** As a user, I want to post my photo so that, I can share what I am wearing today with my friends.
 * **#2 Seeing a preview of a photo and added items:** As a user, I want to have a preview screen before posting so that I can see as a third part user how my post looks.
 * **#3 Posting without items:** As a user, I want to post my photo without adding my items, so that I do not need to share all the time the clothes that I put. 
