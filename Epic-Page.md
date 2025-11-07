@@ -12,4 +12,14 @@ Allow users to manage core profile and privacy settings: avatar, username, login
 
 ## Inventory Epic
 
+
 ## Post Epic 
+**Introduction:** As a user, I want to post my photo and see my friends post. 
+
+User Stories:
+
+* Ability to post: As a user, I want to post my photo so that, I can share what I am wearing today with my friends.
+* Seeing a preview of a photo and added items: As a user, I want to have a preview screen before posting so that I can see as a third part user how my post looks. #26
+* Posting without items: As a user, I want to post my photo without adding my items, so that I do not need to share all the time the clothes that I put. 
+
+ 
