@@ -9,6 +9,16 @@
 
 
 ## Map Epic
+**Introduction:** Provide a map interface that centers on the user, lets users tag posts with locations, and displays friends' posts on the map while respecting privacy settings.
+
+* **#1 Map Centered on User Location**
+As a user, I want to see the map centered on my current location (device or profile location) so I immediately view nearby posts and places.
+* **#2 Assign Location to Post **
+As a user, I want to optionally assign a location to each post when creating or editing it so my post appears at the correct point on the map.
+* **#3 Friends' Posts on Map**
+As a user, I want to see friends' posts displayed on the map (respecting their privacy settings: public vs. private) so I can discover their shared locations and content.
+* **#4 Open Post from Map Icon**
+As a user, I want clicking a friend's post icon on the map to open that post's detail view so I can read and interact with it directly.
 
 ## Inventory Epic
 
