@@ -1,4 +1,5 @@
 ## Account Epic
+Allow users to manage core profile and privacy settings: avatar, username, login email display, location, and account visibility.
 * As a user, I want to upload, replace, or delete my profile picture so my avatar displays correctly across the app.
 * As a user, I want to set and change my username with uniqueness enforced, so my public handle is consistent and discoverable.
 * As a user, I want to see the login email, so I can confirm which account is connected.
