@@ -1,6 +1,6 @@
-User Experience tests: 
+# User Experience (UX) tests: 
 
-Small intro to show them before getting started:
+## Small intro to show them before getting started:
 
 Welcome to OOTD - Outfit of the Day! 👗👔
 
@@ -17,7 +17,7 @@ Ask questions if something is unclear
 Share your honest opinions about what you like or find confusing
 
 
-Questions we could ask to the Testers:
+## Questions we could ask to the Testers:
 1. Log in to the app with a google account
 1. Add a username and a date of birth
 1. Send a follow request to ‘cocostein’.
@@ -27,7 +27,7 @@ Questions we could ask to the Testers:
 
 
  
-How to test: 
+## How to test: 
 - Figma tests: 
   - Set up the figma emulator. 
   - Get information about the user, such as his age range, familiarity with technology and with fashion application. 
