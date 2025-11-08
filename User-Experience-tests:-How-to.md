@@ -7,7 +7,7 @@ Questions we could ask to the Testers:
 1. Send a follow request to ‘cocostein’.
 1. Edit your profile picture
 1. Add a new ‘fit check’ with an item
-1. Look at your notification
+1. Look at your notifications
 
 
  
