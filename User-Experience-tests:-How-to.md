@@ -5,9 +5,11 @@
 Welcome to OOTD - Outfit of the Day! 👗👔
 
 What is OOTD?
+
 OOTD (Outfit of the Day) is a mobile app designed to help you organize, plan, and share your daily outfits. Whether you're looking for style inspiration, want to keep track of what you wear, or simply need help deciding what to put on each morning, OOTD is here to make your fashion life easier.
 
 What to expect during this test
+
 We're interested in understanding how you interact with the app and hearing your honest feedback. There are no right or wrong answers—we want to learn from your experience to make OOTD better.
 
 Feel free to:
