@@ -36,7 +36,7 @@ Only age and gender are included to help identify potential demographic patterns
 
 The main changes we decided to do after these tests were the following : 
 - Change date format when registering to DD/MM/YYYY to better align with most users' habits.
-- Change notifications icon visibility by modifying its color and size
+- Change notifications icon visibility by modifying its color and/or size
 - Change the layout of the post and add items buttons when user has not yet added an item. 
 - Change cateogry parameter to be a dropdown menu where the user just picks out an option from a list (no typing).
 - Change the optional fields when adding an item to be dashed.
