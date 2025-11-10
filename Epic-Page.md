@@ -35,4 +35,7 @@ As a user, I want clicking a friend's post icon on the map to open that post's d
 * **#2 Seeing a preview of a photo and added items:** As a user, I want to have a preview screen before posting so that I can see as a third part user how my post looks.
 * **#3 Posting without items:** As a user, I want to post my photo without adding my items, so that I do not need to share all the time the clothes that I put. 
 
- 
+## Notifications Epic
+**Introduction:** Provide user the possibility to be notified about events of the app and also notify others of their actions.
+
+* **#1 Ability to follow other users:** As a user, I want to notify other users that I want to follow them, so that I can become friends with them and see their photos.
