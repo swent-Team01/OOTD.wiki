@@ -40,7 +40,7 @@ The main changes we decided to do after these tests were the following :
 - Change the layout of the post and add items buttons when user has not yet added an item. 
 - Change category parameter to be a dropdown menu where the user just picks out an option from a list (no typing).
 - Change the optional fields when adding an item to be dashed.
-- Pressing enter when changing a field in Account now saves the change.
+- Pressing enter when changing a field in Account now saves the change :white_check_mark:.
 - Instead of having "Next" text before posting change it to "Add items" to draw attention to that activity :white_check_mark:.
 
 
