@@ -35,10 +35,10 @@ As a user, I want clicking a friend's post icon on the map to open that post's d
 * **#1 Ability to post:** As a user, I want to post my photo so that, I can share what I am wearing today with my friends.
 * **#2 Seeing a preview of a photo and added items:** As a user, I want to have a preview screen before posting so that I can see as a third part user how my post looks.
 * **#3 Posting without items:** As a user, I want to post my photo without adding my items, so that I do not need to share all the time the clothes that I put. 
-* **#4: Seeing others clothes:** As a user, I want to see what my friends are wearing on that day, with detailed information on the specific item, so I can get an inspiration for myself.
-* **#5: Sharing what am I wearing today:** As a user I want to share informations about clothes that I wear today like the place, price, brand etc.
-* **#6: Having a time indicator:** As a user, I want to see the remaining time of a post on the feed so that I can know how much more time I can see it. 
-* **#7: Ability to edit my items before posting:** As a user, I want to edit my items before posting everthing.
+* **#4 Seeing others clothes:** As a user, I want to see what my friends are wearing on that day, with detailed information on the specific item, so I can get an inspiration for myself.
+* **#5 Sharing what am I wearing today:** As a user I want to share informations about clothes that I wear today like the place, price, brand etc.
+* **#6 Having a time indicator:** As a user, I want to see the remaining time of a post on the feed so that I can know how much more time I can see it. 
+* **#7 Ability to edit my items before posting:** As a user, I want to edit my items before posting everthing.
 
 
 ## Notifications Epic
