@@ -26,7 +26,8 @@ As a user, I want to see friends' posts displayed on the map (respecting their p
 As a user, I want clicking a friend's post icon on the map to open that post's detail view so I can read and interact with it directly.
 
 ## Inventory Epic
-
+**Introduction:** Provide a user to ability to store their items that they want to use it for later posts. 
+* **#1 Adding items in my inventory** As a user, I want to store my items in an inventory so that, I can reuse them for different posts and I do not need to each time create a new item. 
 
 ## Post Epic 
 **Introduction:** Provide user a flow on posting their photo and what they are wearing on the day they are posing it. 
