@@ -37,4 +37,4 @@ Preface the description with the issue ID from Github Projects. This makes track
 ## PR naming guidelines
 The format to follow is : Type of issue : Small summary
 
-Ex.: Fix : Wrong color shown on Account screen
+Ex.: ´Fix : Wrong color shown on Account screen`
