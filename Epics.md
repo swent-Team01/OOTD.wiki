@@ -7,7 +7,6 @@
 * **#5 Location Editing with text input:** As a user, I want to view and edit my sign-up location with free-text input and saved to my profile so my location stays accurate.
 * **#6 Account visibility:** As a user, I want to toggle account visibility between Public and Private (Public = posts visible to everyone; Private = posts visible only to approved friends),,so my privacy preference is enforced.
 * **#7 Searching friends account:** As a user, I want to be able to search my friends account.
-* **#8 Follow an account:** As a user, I want to follow my friends account and they follow my account back so that we can see what we are wearing on that day and share our outfits between each other.
 
 ## Authentication: Epic
 **Introduction:** Provide secure Google sign-in, persistent sessions, and sign-out so users can access the app easily and stay logged in across visits.
