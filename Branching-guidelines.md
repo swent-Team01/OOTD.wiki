@@ -33,3 +33,8 @@ Preface the description with the issue ID from Github Projects. This makes track
 **Example:**
 - `feat/UNI-45-create-sidebar-component`
 - `fix/UNI-12-fix-missing-footer-link`
+
+## PR naming guidelines
+The format to follow is : Type of issue : Small summary
+
+Ex.: Fix : Wrong color shown on Account screen
