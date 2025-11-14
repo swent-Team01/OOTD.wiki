@@ -6,6 +6,7 @@
 * **#4 Location Editing with GPS:** As a user, I want to view and edit my sign-up location with GPS input and saved to my profile so I can easily submit my location and my location stays accurate.
 * **#5 Location Editing with text input:** As a user, I want to view and edit my sign-up location with free-text input and saved to my profile so my location stays accurate.
 * **#6 Account visibility:** As a user, I want to toggle account visibility between Public and Private (Public = posts visible to everyone; Private = posts visible only to approved friends),,so my privacy preference is enforced.
+* **#7 Profile page appears:** As a user, I want to see the profile page of the user that I am searching, when I clicked on their name on the search bar. So that, I can make user that I follow the right user. 
 
 
 ## Authentication: Epic
