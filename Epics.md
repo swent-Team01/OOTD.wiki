@@ -48,3 +48,4 @@ As a user, I want clicking a friend's post icon on the map to open that post's d
 
 * **#1 Ability to follow other users:** As a user, I want to notify other users that I want to follow them, so that I can become friends with them and see their photos.
 * **#2 Searching friends account:** As a user, I want to be able to search my friends account.
+* **#3 Getting push notifications:** As a user, I want to be notified as fast as possible when someone wants to follow me, so that I can discover their posts more quickly.
