@@ -33,7 +33,7 @@ Only age and gender are included to help identify potential demographic patterns
 ## Conclusions 
 
 The main changes we decided to do after these tests were the following : 
-- Change date format when registering to DD/MM/YYYY to better align with most users' habits.
+- Change date format when registering to DD/MM/YYYY to better align with most users' habits :white_check_mark:.
 - Change notifications icon visibility by modifying its color and/or size :white_check_mark:.
 - Change the layout or color of the post and add items buttons when user has not yet added an item :white_check_mark:. 
 - Change category parameter to be a dropdown menu where the user just picks out an option from a list (no typing) :white_check_mark:.
