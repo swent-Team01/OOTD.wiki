@@ -29,8 +29,6 @@ Only age and gender are included to help identify potential demographic patterns
 - Didn't notice bell icon for notifications at all. 
 - **Overall**: Moderate usability with several small friction points.
 
-**User 5 (19, M)**: ...
-
 
 ## Conclusions 
 
