@@ -6,7 +6,7 @@
 * **#4 Location Editing with GPS:** As a user, I want to view and edit my sign-up location with GPS input and saved to my profile so I can easily submit my location and my location stays accurate.
 * **#5 Location Editing with text input:** As a user, I want to view and edit my sign-up location with free-text input and saved to my profile so my location stays accurate.
 * **#6 Account visibility:** As a user, I want to toggle account visibility between Public and Private (Public = posts visible to everyone; Private = posts visible only to approved friends),,so my privacy preference is enforced.
-* **#7 Searching friends account:** As a user, I want to be able to search my friends account.
+
 
 ## Authentication: Epic
 **Introduction:** Provide secure Google sign-in, persistent sessions, and sign-out so users can access the app easily and stay logged in across visits.
@@ -46,3 +46,4 @@ As a user, I want clicking a friend's post icon on the map to open that post's d
 **Introduction:** Provide user the possibility to be notified about events of the app and also notify others of their actions.
 
 * **#1 Ability to follow other users:** As a user, I want to notify other users that I want to follow them, so that I can become friends with them and see their photos.
+* **#7 Searching friends account:** As a user, I want to be able to search my friends account.
