@@ -47,4 +47,4 @@ As a user, I want clicking a friend's post icon on the map to open that post's d
 **Introduction:** Provide user the possibility to be notified about events of the app and also notify others of their actions.
 
 * **#1 Ability to follow other users:** As a user, I want to notify other users that I want to follow them, so that I can become friends with them and see their photos.
-* **#7 Searching friends account:** As a user, I want to be able to search my friends account.
+* **#2 Searching friends account:** As a user, I want to be able to search my friends account.
