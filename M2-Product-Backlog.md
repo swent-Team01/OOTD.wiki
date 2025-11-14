@@ -1,2 +1,0 @@
-- As a user I want to be able to navigate quickly to the pages I use the most to gain time and avoid unnecessary taps.
-- As a user I want to be able to set my profile to public/private and switch between the two to better protect my personal information.
