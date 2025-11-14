@@ -8,7 +8,6 @@
 * **#6 Account visibility:** As a user, I want to toggle account visibility between Public and Private (Public = posts visible to everyone; Private = posts visible only to approved friends),,so my privacy preference is enforced.
 * **#7 Profile page appears:** As a user, I want to see the profile page of the user that I am searching, when I clicked on their name on the search bar. So that, I can make user that I follow the right user. 
 
-
 ## Authentication: Epic
 **Introduction:** Provide secure Google sign-in, persistent sessions, and sign-out so users can access the app easily and stay logged in across visits.
 - **#1 Google Sign-In:** As a user, I want to sign in with Google so I can authenticate quickly without creating a separate password.
