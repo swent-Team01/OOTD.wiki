@@ -40,6 +40,8 @@ As a user, I want clicking a friend's post icon on the map to open that post's d
 * **#5 Sharing what am I wearing today:** As a user I want to share informations about clothes that I wear today like the place, price, brand etc.
 * **#6 Having a time indicator:** As a user, I want to see the remaining time of a post on the feed so that I can know how much more time I can see it. 
 * **#7 Ability to edit my items before posting:** As a user, I want to edit my items before posting everthing.
+* **#8 More item details for further details:** As a user, I want to have more fields for the items so I can add details about them to share with my friends.
+* **#8 Copy link/notes button:** As a user, I want to be able to easily copy the links from my friends' posts so I can easily paste the link in a web browser. 
 
 
 ## Notifications Epic
