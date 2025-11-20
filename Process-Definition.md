@@ -120,4 +120,6 @@
   *  Week 7 Meeting: SM - Marc, PO - Bianca
   *  Week 8 Meeting: SM - Julien, PO - Stefan
   *  Week 9 Meeting: SM - Asli, PO - Corentin,
-  *  Week 10 Meeting: SM - Clemens, PO - Marc 
+  *  Week 10 Meeting: SM - Bianca, PO - Marc
+  *  Week 11 Meeting: TBD
+ 
