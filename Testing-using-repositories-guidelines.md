@@ -21,3 +21,6 @@ If you want to use tests that use the FirebaseEmulator, you need to inherit the 
 # How to use repositories in the new tests?
 
 Just use them as simple attributes of the class because they are inherited from FirestoreTest. Therefore if you want to access the outfitPostRepository, you just need to do outfitPostRepository.yourFunction()
+
+
+Link for the User Beta test: [docs](https://docs.google.com/document/d/1BlSI4H9mYibaUJ6K45IAn0UybfhD3scmbfdlxPQSAUE/edit?usp=sharing)
