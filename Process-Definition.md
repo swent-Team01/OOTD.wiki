@@ -113,7 +113,6 @@
  - 17 hrs of work - including all meetings - 12 hrs of independent work coding
 
  # Planning for SM and PO roles weekly
- ### We plan the first 7 weeks 
   *  Week 4 Meeting: SM - Stefan, PO - Julien
   *  Week 5 Meeting: SM - Bianca, PO - Asli
   *  Week 6 Meeting: SM - Corentin, PO - Clemens,
@@ -121,5 +120,9 @@
   *  Week 8 Meeting: SM - Julien, PO - Stefan
   *  Week 9 Meeting: SM - Asli, PO - Corentin,
   *  Week 10 Meeting: SM - Bianca, PO - Marc
-  *  Week 11 Meeting: TBD
+  *  Week 11 Meeting: SM - Julien, PO - Corentin
+  *  Week 12 Meeting: SM - Clemens, PO - Stefan
+  *  Week 13 Meeting: SM - Clemens, PO - Marc
+  *  Week 14 Meeting: SM - Clemens, PO - Marc
+
  
