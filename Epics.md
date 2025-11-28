@@ -25,6 +25,7 @@ As a user, I want to optionally assign a location to each post when creating or 
 As a user, I want to see friends' posts displayed on the map (respecting their privacy settings: public vs. private) so I can discover their shared locations and content.
 * **#4 Open Post from Map Icon:**
 As a user, I want clicking a friend's post icon on the map to open that post's detail view so I can read and interact with it directly.
+* **#5 Find friends based on their location:** As an OOTD user, I want to connect with new friends based on their location, so I can discover fresh fashion inspiration and engage with a local community of style enthusiasts.
 
 ## Inventory Epic
 **Introduction:** Provide a user to ability to store their items that they want to use it for later posts. 
