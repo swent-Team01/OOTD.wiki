@@ -1,0 +1,36 @@
+# General
+- [ ] back arrow is clickable on screens were it should not be clickable eg. accountPage coming from editAccountPage
+- [ ] If a friend deletes their account, the feed is broken
+- [ ] If deleting account, the user should also be deleted in the list of the friends 
+- [ ] when uploading from the gallery the picture should correctly be centered
+- [ ] AI autocompletion for feeds
+- [ ] make profile pictures clickable to b
+e sent to viewpage 
+
+# Add / Edit Item screen 
+- [ ] Make Save and Delete item a floating button
+
+# Feed
+- [ ] adjust feed to image size
+- [ ] description is not constant in preview post and editpost screen 
+
+
+# ViewProfilePage
+- [ ] implement follow button 
+- [ ] update friendlist count
+- [ ] make friendlist clickable and display friend list
+
+# Account Screen
+- [ ] cache account screen to fix loading
+
+# Edit Account Screen 
+- [ ] delete and edit profile picture should be clearer
+
+# Map Screen 
+- [ ]  100+ posts on same location
+
+#  Search Screen 
+- [ ] Title too big 
+
+
+
