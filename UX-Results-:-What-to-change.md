@@ -29,7 +29,7 @@
 - [ ]  100+ posts on same location
 
 #  Search Screen 
-- [ ] Title too big 
+- [x] Title too big (Marc)
 
 
 
