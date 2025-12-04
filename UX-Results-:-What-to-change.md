@@ -7,7 +7,8 @@
 - [ ] make profile pictures clickable to be sent to viewpage 
 
 # Add / Edit Item screen 
-- [ ] Make Save and Delete item a floating button
+- [x] Make Save and Delete item a floating button (Corentin)
+- [X] Search bar when adding item on post (Corentin)
 
 # Feed
 - [ ] adjust feed to image size
