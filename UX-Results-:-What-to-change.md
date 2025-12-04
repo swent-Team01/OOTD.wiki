@@ -1,6 +1,6 @@
 # General
 - [ ] back arrow is clickable on screens were it should not be clickable eg. accountPage coming from editAccountPage
-- [ ] If a friend deletes their account, the feed is broken
+- [x] If a friend deletes their account, the feed is broken (Marc)
 - [ ] If deleting account, the user should also be deleted in the list of the friends 
 - [ ] when uploading from the gallery the picture should correctly be centered
 - [ ] AI autocompletion for feeds
