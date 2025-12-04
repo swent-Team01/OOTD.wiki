@@ -4,8 +4,7 @@
 - [ ] If deleting account, the user should also be deleted in the list of the friends 
 - [ ] when uploading from the gallery the picture should correctly be centered
 - [ ] AI autocompletion for feeds
-- [ ] make profile pictures clickable to b
-e sent to viewpage 
+- [ ] make profile pictures clickable to be sent to viewpage 
 
 # Add / Edit Item screen 
 - [ ] Make Save and Delete item a floating button
