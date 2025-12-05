@@ -9,8 +9,8 @@
 - [ ] Add a short guide to present to users that will start to use the app for the first time. 
 
 # Add / Edit Item screen 
-- [x] Make Save and Delete item a floating button (Corentin)
-- [X] Search bar when adding item on post (Corentin)
+- [x] Make Save and Delete item a floating button (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
+- [X] Search bar when adding item on post (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
 
 # Feed
 - [ ] adjust feed to image size
