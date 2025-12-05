@@ -31,6 +31,7 @@
 
 # Map Screen 
 - [ ]  100+ posts on same location
+- [ ] when not posted, other posts are visible on the map
 
 #  Search Screen 
 - [x] Title too big (Marc)
