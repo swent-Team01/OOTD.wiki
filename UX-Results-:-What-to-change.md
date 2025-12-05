@@ -4,7 +4,7 @@
 - [ ] If deleting account, the user should also be deleted in the list of the friends 
 - [ ] when uploading from the gallery the picture should correctly be centered
 - [ ] AI autocompletion for feeds
-- [x] make profile pictures clickable to be sent to viewpage (Bianca) - same task as the one in the feed but more general
+- [x] make profile pictures clickable to be sent to viewpage (Bianca) 
 - [ ] Bottom bar is not visible
 - [ ] Add a short guide to present to users that will start to use the app for the first time. 
 
@@ -15,8 +15,7 @@
 
 # Feed
 - [ ] adjust feed to image size
-- [x] description is not constant in preview post and editpost screen (Bianca)
-- [x] the profile pictures in the feed should be clickable to navigate the user's profile page. (Bianca)
+- [x] description is not constant in preview post and editpost screen - character count (Bianca)
 
 # ViewProfilePage
 - [ ] implement follow button 
