@@ -4,7 +4,7 @@
 - [ ] If deleting account, the user should also be deleted in the list of the friends 
 - [ ] when uploading from the gallery the picture should correctly be centered
 - [ ] AI autocompletion for feeds
-- [ ] make profile pictures clickable to be sent to viewpage 
+- [x] make profile pictures clickable to be sent to viewpage (Bianca) - same task as the one in the feed but more general
 - [ ] Bottom bar is not visible
 - [ ] Add a short guide to present to users that will start to use the app for the first time. 
 
