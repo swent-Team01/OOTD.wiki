@@ -14,8 +14,8 @@
 
 # Feed
 - [ ] adjust feed to image size
-- [ ] description is not constant in preview post and editpost screen 
-- [ ] the profile pictures in the feed should be clickable to navigate the user's profile page. 
+- [x] description is not constant in preview post and editpost screen (Bianca)
+- [x] the profile pictures in the feed should be clickable to navigate the user's profile page. (Bianca)
 
 # ViewProfilePage
 - [ ] implement follow button 
