@@ -5,6 +5,8 @@
 - [ ] when uploading from the gallery the picture should correctly be centered
 - [ ] AI autocompletion for feeds
 - [ ] make profile pictures clickable to be sent to viewpage 
+- [ ] Bottom bar is not visible
+- [ ] Add a short guide to present to users that will start to use the app for the first time. 
 
 # Add / Edit Item screen 
 - [x] Make Save and Delete item a floating button (Corentin)
@@ -13,7 +15,7 @@
 # Feed
 - [ ] adjust feed to image size
 - [ ] description is not constant in preview post and editpost screen 
-
+- [ ] the profile pictures in the feed should be clickable to navigate the user's profile page. 
 
 # ViewProfilePage
 - [ ] implement follow button 
@@ -32,6 +34,7 @@
 #  Search Screen 
 - [x] Title too big (Marc)
 
-
+# Fit Check 
+- [ ] Instead of having a button the image should be clickable
 
 
