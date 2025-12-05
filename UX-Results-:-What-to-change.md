@@ -11,6 +11,7 @@
 # Add / Edit Item screen 
 - [x] Make Save and Delete item a floating button (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
 - [X] Search bar when adding item on post (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
+- [ ] Improve Flow of adding new items. Take inspiration from Vinted (Corentin)
 
 # Feed
 - [ ] adjust feed to image size
@@ -23,7 +24,7 @@
 - [ ] make friendlist clickable and display friend list
 
 # Account Screen
-- [ ] cache account screen to fix loading
+- [ ] cache account screen to fix loading (Clemens)
 
 # Edit Account Screen 
 - [ ] delete and edit profile picture should be clearer
