@@ -1,4 +1,4 @@
-# General
+# General (Link PR to the task)
 - [ ] back arrow is clickable on screens were it should not be clickable eg. accountPage coming from editAccountPage
 - [x] If a friend deletes their account, the feed is broken (Marc)
 - [ ] If deleting account, the user should also be deleted in the list of the friends 
