@@ -1,7 +1,7 @@
 # General (Link PR to the task)
 - [ ] back arrow is clickable on screens were it should not be clickable eg. accountPage coming from editAccountPage
 - [x] If a friend deletes their account, the feed is broken (Marc)
-- [ ] If deleting account, the user should also be deleted in the list of the friends 
+- [x] If deleting account, the user should also be deleted in the list of the friends (Clemens)
 - [ ] when uploading from the gallery the picture should correctly be centered
 - [ ] AI autocompletion for feeds
 - [x] make profile pictures clickable to be sent to viewpage (Bianca) 
@@ -11,7 +11,7 @@
 # Add / Edit Item screen 
 - [x] Make Save and Delete item a floating button (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
 - [X] Search bar when adding item on post (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
-- [ ] Improve Flow of adding new items. Take inspiration from Vinted (Corentin)
+- [x] Improve Flow of adding new items. Take inspiration from Vinted (Corentin)
 
 # Feed
 - [ ] adjust feed to image size
