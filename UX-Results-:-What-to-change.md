@@ -1,7 +1,7 @@
 # General (Link PR to the task)
 - [ ] back arrow is clickable on screens were it should not be clickable eg. accountPage coming from editAccountPage
 - [x] If a friend deletes their account, the feed is broken (Marc)
-- [x] If deleting account, the user should also be deleted in the list of the friends (Clemens)
+- [x] If deleting account, the user should also be deleted in the list of the friends (Clemens) [PR](https://github.com/swent-Team01/OOTD/pull/481)
 - [ ] when uploading from the gallery the picture should correctly be centered
 - [ ] AI autocompletion for feeds
 - [x] make profile pictures clickable to be sent to viewpage (Bianca) 
