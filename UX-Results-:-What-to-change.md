@@ -14,7 +14,7 @@
 - [x] Improve Flow of adding new items. Take inspiration from Vinted (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/482)
 
 # Feed
-- [ ] adjust feed to image size
+- [ ] adjust feed to image size (Aslı)
 - [x] description is not constant in preview post and editpost screen - character count (Bianca)
 
 # ViewProfilePage
