@@ -26,7 +26,7 @@
 - [ ] cache account screen to fix loading (Clemens)
 
 # Edit Account Screen 
-- [ ] delete and edit profile picture should be clearer
+- [x] delete and edit profile picture should be clearer (Marc)
 
 # Map Screen 
 - [ ]  100+ posts on same location (Julien)
