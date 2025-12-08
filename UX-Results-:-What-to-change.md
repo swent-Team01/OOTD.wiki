@@ -29,8 +29,8 @@
 - [ ] delete and edit profile picture should be clearer
 
 # Map Screen 
-- [ ]  100+ posts on same location
-- [ ] when not posted, other posts are visible on the map
+- [ ]  100+ posts on same location (Julien)
+- [ ] when not posted, other posts are visible on the map (Julien)
 
 #  Search Screen 
 - [x] Title too big (Marc)
