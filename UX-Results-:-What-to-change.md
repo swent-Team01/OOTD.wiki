@@ -20,10 +20,10 @@
 # ViewProfilePage
 - [ ] implement follow button 
 - [ ] update friendlist count
-- [ ] make friendlist clickable and display friend list
 
 # Account Screen
 - [ ] cache account screen to fix loading (Clemens)
+- [ ] make friendlist clickable and display friend list (Marc)
 
 # Edit Account Screen 
 - [x] delete and edit profile picture should be clearer (Marc)
