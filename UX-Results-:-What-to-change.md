@@ -3,7 +3,7 @@
 - [x] If a friend deletes their account, the feed is broken (Marc)
 - [x] If deleting account, the user should also be deleted in the list of the friends (Clemens) [PR](https://github.com/swent-Team01/OOTD/pull/481)
 - [ ] when uploading from the gallery the picture should correctly be centered
-- [ ] AI autocompletion for feeds (Corentin)
+- [ ] AI autocompletion for feeds
 - [x] make profile pictures clickable to be sent to viewpage (Bianca) [PR](https://github.com/swent-Team01/OOTD/pull/487)
 - [ ] Bottom bar is not visible
 - [ ] Add a short guide to present to users that will start to use the app for the first time. 
@@ -12,7 +12,7 @@
 - [x] Make Save and Delete item a floating button (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
 - [X] Search bar when adding item on post (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
 - [x] Improve Flow of adding new items. Take inspiration from Vinted (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/482)
-- [ ] Improve Item Card consistency across the app and make the inventory retractable. (Corentin)
+
 # Feed
 - [ ] adjust feed to image size (Aslı)
 - [x] description is not constant in preview post and editpost screen - character count (Bianca)
