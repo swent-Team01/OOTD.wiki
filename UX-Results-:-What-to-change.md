@@ -4,7 +4,7 @@
 - [x] If deleting account, the user should also be deleted in the list of the friends (Clemens) [PR](https://github.com/swent-Team01/OOTD/pull/481)
 - [ ] when uploading from the gallery the picture should correctly be centered
 - [ ] AI autocompletion for feeds
-- [x] make profile pictures clickable to be sent to viewpage (Bianca) 
+- [x] make profile pictures clickable to be sent to viewpage (Bianca) [PR](https://github.com/swent-Team01/OOTD/pull/487)
 - [ ] Bottom bar is not visible
 - [ ] Add a short guide to present to users that will start to use the app for the first time. 
 
