@@ -37,6 +37,6 @@
 - [x] Title too big (Marc)
 
 # Fit Check 
-- [ ] Instead of having a button the image should be clickable
+- [x] Instead of having a button the image should be clickable (Marc)
 
 
