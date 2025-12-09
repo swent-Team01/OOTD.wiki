@@ -31,7 +31,8 @@
 # Map Screen 
 - [ ]  100+ posts on same location (Julien)
 - [ ] when not posted, other posts are visible on the map (Julien)
-- [ ] map icon does not turn to blue upon clickin via nav bar (Marc)
+- [x] map icon does not turn to blue upon clickin via nav bar (Marc)
+- [x] blank space between map and bottom bar
 
 #  Search Screen 
 - [x] Title too big (Marc)
