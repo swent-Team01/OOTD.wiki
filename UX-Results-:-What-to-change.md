@@ -29,10 +29,10 @@
 
 # Account Screen
 - [ ] cache account screen to fix loading (Clemens)
-- [x] make friendlist clickable and display friend list (Marc)
+- [x] make friendlist clickable and display friend list (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/493)
 
 # Edit Account Screen 
-- [x] delete and edit profile picture should be clearer (Marc)
+- [x] delete and edit profile picture should be clearer (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/493)
 
 # Map Screen 
 - [ ]  100+ posts on same location 
