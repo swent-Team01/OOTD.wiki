@@ -1,4 +1,6 @@
 # General (Link PR to the task)
+- [ ] change fonts (title:artistic, body:more readable) to increase readability across the app. 
+- [ ] remove welcome font in sign in screen
 - [ ] back arrow is clickable on screens were it should not be clickable eg. accountPage coming from editAccountPage
 - [x] If a friend deletes their account, the feed is broken (Marc)
 - [x] If deleting account, the user should also be deleted in the list of the friends (Clemens) [PR](https://github.com/swent-Team01/OOTD/pull/481)
@@ -29,7 +31,7 @@
 - [x] delete and edit profile picture should be clearer (Marc)
 
 # Map Screen 
-- [ ]  100+ posts on same location (Julien)
+- [ ]  100+ posts on same location 
 - [ ] when not posted, other posts are visible on the map (Julien)
 - [x] map icon does not turn to blue upon clickin via nav bar (Marc)
 
