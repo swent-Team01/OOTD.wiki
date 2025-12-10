@@ -9,7 +9,9 @@
 - [x] make profile pictures clickable to be sent to viewpage (Bianca) [PR](https://github.com/swent-Team01/OOTD/pull/487)
 - [ ] Bottom bar is not visible
 - [ ] Add a short guide to present to users that will start to use the app for the first time. 
-- [ ] Darker colors for bottom bar (Marc)
+- [x] Darker colors for bottom bar (Marc)
+- [ ] Check that beta screen works as expected (Marc)
+- [ ] Feat: Add more than one image per item
 
 # Add / Edit Item screen 
 - [x] Make Save and Delete item a floating button (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
