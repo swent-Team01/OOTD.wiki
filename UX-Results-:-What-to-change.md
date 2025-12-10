@@ -9,7 +9,7 @@
 - [x] make profile pictures clickable to be sent to viewpage (Bianca) [PR](https://github.com/swent-Team01/OOTD/pull/487)
 - [ ] Bottom bar is not visible
 - [ ] Add a short guide to present to users that will start to use the app for the first time. 
-- [x] Darker colors for bottom bar (Marc)
+- [x] Darker colors for bottom bar (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
 - [ ] Check that beta screen works as expected (Marc)
 - [ ] Feat: Add more than one image per item
 
@@ -21,7 +21,7 @@
 # Feed
 - [ ] adjust feed to image size (Aslı)
 - [x] description is not constant in preview post and editpost screen - character count (Bianca)
-- [ ] Make more clear that the photo for fit check is required (Marc)
+- [x] Make more clear that the photo for fit check is required (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
 
 # ViewProfilePage
 - [ ] implement follow button 
@@ -37,12 +37,12 @@
 # Map Screen 
 - [ ]  100+ posts on same location 
 - [ ] when not posted, other posts are visible on the map (Julien)
-- [x] map icon does not turn to blue upon clickin via nav bar (Marc)
+- [x] map icon does not turn to blue upon clickin via nav bar (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
 
 #  Search Screen 
-- [x] Title too big (Marc)
+- [x] Title too big (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
 
 # Fit Check 
-- [x] Instead of having a button the image should be clickable (Marc)
+- [x] Instead of having a button the image should be clickable (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
 
 
