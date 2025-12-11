@@ -19,7 +19,7 @@
 - [x] Improve Flow of adding new items. Take inspiration from Vinted (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/482)
 
 # Feed
-- [ ] adjust feed to image size (Aslı)
+- [x] adjust feed to image size (Aslı) [PR](https://github.com/swent-Team01/OOTD/pull/505) [PR](https://github.com/swent-Team01/OOTD/pull/517)
 - [x] description is not constant in preview post and editpost screen - character count (Bianca)
 - [x] Make more clear that the photo for fit check is required (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
 
