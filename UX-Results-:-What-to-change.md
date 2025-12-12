@@ -40,9 +40,9 @@
 - [x] delete and edit profile picture should be clearer (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/493)
 
 # Map Screen 
-- [ ] change map title to OOTD for consistency across the app (Julien)
+- [X] change map title to OOTD for consistency across the app (Julien) [PR](https://github.com/swent-Team01/OOTD/pull/523)
 - [ ]  100+ posts on same location 
-- [ ] when not posted, other posts are visible on the map (Julien)
+- [X] when not posted, other posts are visible on the map (Julien) [PR](https://github.com/swent-Team01/OOTD/pull/523)
 - [x] map icon does not turn to blue upon clickin via nav bar (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
 
 #  Search Screen 
