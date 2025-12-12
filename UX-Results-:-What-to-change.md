@@ -19,6 +19,7 @@
 - [X] Search bar when adding item on post (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
 - [x] Improve Flow of adding new items. Take inspiration from Vinted (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/482)
 - [ ] Draw more attention to additional details tab (maybe make larger)
+- [ ] Add alert dialog when deleting an item (same as for pfp)
 
 
 # Feed
