@@ -11,18 +11,23 @@
 - [x] Darker colors for bottom bar (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
 - [ ] Check that beta screen works as expected (Marc)
 - [ ] Add a short guide to present to users that will start to use the app for the first time. (ties in to the above perhaps refactor it)
-- [ ] Update README.md (Marc)
-- [ ] Feat: Add more than one image per item
+- [x] Update README.md (Marc)
+- [ ] Date format in Register screen is bugged and still in US mode
+//- [ ] Feat: Add more than one image per item//
 
 # Add / Edit Item screen 
 - [x] Make Save and Delete item a floating button (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
 - [X] Search bar when adding item on post (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
 - [x] Improve Flow of adding new items. Take inspiration from Vinted (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/482)
+- [ ] Draw more attention to additional details tab (maybe make larger)
+
 
 # Feed
 - [x] adjust feed to image size (Aslı) [PR](https://github.com/swent-Team01/OOTD/pull/505) [PR](https://github.com/swent-Team01/OOTD/pull/517)
 - [x] description is not constant in preview post and editpost screen - character count (Bianca)
 - [x] Make more clear that the photo for fit check is required (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
+- [ ] Combine see Post and see Fit into one screen (Bianca)
+- [ ] Replace star icon in top left with a similar box for the likes in the post but with a star icon instead (Maybe also do it for inventory)
 
 # ViewProfilePage
 - [X] implement follow button 
