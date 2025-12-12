@@ -14,8 +14,6 @@
 - [x] Update README.md (Marc)
 - [ ] Date format in Register screen is bugged and still in US mode
 
-//- [ ] Feat: Add more than one image per item//
-
 # Add / Edit Item screen 
 - [x] Make Save and Delete item a floating button (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
 - [X] Search bar when adding item on post (Corentin) [PR](https://github.com/swent-Team01/OOTD/pull/460)
@@ -53,5 +51,9 @@
 # Fit Check 
 - [x] Instead of having a button the image should be clickable (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
 - [ ] Align icons for remove/edit and dropdown arrow
+- [ ] Crop images (Coco)
+
+# Wishful thinking 
+- [ ] Feat: Add more than one image per item
 
 
