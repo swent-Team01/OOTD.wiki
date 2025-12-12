@@ -11,6 +11,7 @@
 - [x] Darker colors for bottom bar (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
 - [ ] Check that beta screen works as expected (Marc)
 - [ ] Add a short guide to present to users that will start to use the app for the first time. (ties in to the above perhaps refactor it)
+- [ ] Update README.md (Marc)
 - [ ] Feat: Add more than one image per item
 
 # Add / Edit Item screen 
