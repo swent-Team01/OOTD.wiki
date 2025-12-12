@@ -36,7 +36,7 @@
 - [x] delete and edit profile picture should be clearer (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/493)
 
 # Map Screen 
-- [ ] change map title to OOTD for consistency across the app
+- [ ] change map title to OOTD for consistency across the app (Julien)
 - [ ]  100+ posts on same location 
 - [ ] when not posted, other posts are visible on the map (Julien)
 - [x] map icon does not turn to blue upon clickin via nav bar (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
