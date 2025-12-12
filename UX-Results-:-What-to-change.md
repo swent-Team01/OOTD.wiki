@@ -1,7 +1,7 @@
 # General (Link PR to the task)
 - [ ] change fonts (title:artistic, body:more readable) to increase readability across the app. 
-- [ ] remove welcome font in sign in screen
-- [ ] back arrow is clickable on screens were it should not be clickable eg. accountPage coming from editAccountPage
+- [ ] remove welcome font in sign in screen (Stefan)
+- [ ] back arrow is clickable on screens were it should not be clickable eg. accountPage coming from editAccountPage (Stefan)
 - [x] If a friend deletes their account, the feed is broken (Marc)
 - [x] If deleting account, the user should also be deleted in the list of the friends (Clemens) [PR](https://github.com/swent-Team01/OOTD/pull/481)
 - [ ] when uploading from the gallery the picture should correctly be centered
@@ -25,7 +25,7 @@
 
 # ViewProfilePage
 - [X] implement follow button 
-- [ ] update friendlist count
+- [ ] update friendlist count (Stefan)
 
 # Account Screen
 - [ ] cache account screen to fix loading (Clemens) [PR](https://github.com/swent-Team01/OOTD/pull/509)
