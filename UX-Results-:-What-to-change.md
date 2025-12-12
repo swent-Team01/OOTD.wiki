@@ -24,7 +24,7 @@
 - [x] Make more clear that the photo for fit check is required (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
 
 # ViewProfilePage
-- [ ] implement follow button 
+- [X] implement follow button 
 - [ ] update friendlist count
 
 # Account Screen
