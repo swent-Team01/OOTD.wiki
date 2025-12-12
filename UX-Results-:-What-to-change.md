@@ -13,6 +13,7 @@
 - [ ] Add a short guide to present to users that will start to use the app for the first time. (ties in to the above perhaps refactor it)
 - [x] Update README.md (Marc)
 - [ ] Date format in Register screen is bugged and still in US mode
+
 //- [ ] Feat: Add more than one image per item//
 
 # Add / Edit Item screen 
