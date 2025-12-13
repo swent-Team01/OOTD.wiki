@@ -51,7 +51,7 @@
 
 # Fit Check 
 - [x] Instead of having a button the image should be clickable (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
-- [ ] Align icons for remove/edit and dropdown arrow (Marc)
+- [x] Align icons for remove/edit and dropdown arrow (Marc)
 - [ ] Crop images (Coco)
 
 # Wishful thinking 
