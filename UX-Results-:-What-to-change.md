@@ -9,8 +9,7 @@
 - [x] make profile pictures clickable to be sent to viewpage (Bianca) [PR](https://github.com/swent-Team01/OOTD/pull/487)
 - [ ] Bottom bar is not visible
 - [x] Darker colors for bottom bar (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
-- [ ] Check that beta screen works as expected (Marc)
-- [ ] Add a short guide to present to users that will start to use the app for the first time. (ties in to the above perhaps refactor it)
+- [x] Add a short guide to present to users that will start to use the app for the first time. (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/524)
 - [x] Update README.md (Marc)
 - [x] Date format in Register screen is bugged and still in US mode (Clemens)
 
