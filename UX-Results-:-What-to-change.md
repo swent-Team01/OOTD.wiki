@@ -35,7 +35,7 @@
 # Account Screen
 - [ ] cache account screen to fix loading (Clemens) [PR](https://github.com/swent-Team01/OOTD/pull/509)
 - [x] make friendlist clickable and display friend list (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/493)
-- [ ] Make friend list have clickable profiles (Marc)
+- [x] Make friend list have clickable profiles (Marc)
 
 # Edit Account Screen 
 - [x] delete and edit profile picture should be clearer (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/493)
