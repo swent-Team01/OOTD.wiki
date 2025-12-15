@@ -27,7 +27,7 @@
 - [x] Make more clear that the photo for fit check is required (Marc) [PR](https://github.com/swent-Team01/OOTD/pull/504)
 - [ ] Combine see Post and see Fit into one screen (Bianca)
 - [ ] Replace star icon in top left with a similar box for the likes in the post but with a star icon instead (Maybe also do it for inventory)
-- [x] Enhance alignment of like and button icon in the postCard. (Aslı)
+- [x] Enhance alignment of like and button icon in the postCard. [PR](https://github.com/swent-Team01/OOTD/pull/541) (Aslı) 
 - [ ] Change the delete button for the image reaction in the comments. (Aslı)
 
 # ViewProfilePage
