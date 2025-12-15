@@ -1,5 +1,5 @@
 # General (Link PR to the task)
-- [ ] change fonts (title:artistic, body:more readable) to increase readability across the app. 
+- [ ] change fonts (title:artistic, body:more readable) to increase readability across the app. (Clemens) [PR](https://github.com/swent-Team01/OOTD/pull/548)
 - [ ] remove welcome font in sign in screen (Stefan)
 - [ ] back arrow is clickable on screens were it should not be clickable eg. accountPage coming from editAccountPage (Stefan)
 - [x] If a friend deletes their account, the feed is broken (Marc)
