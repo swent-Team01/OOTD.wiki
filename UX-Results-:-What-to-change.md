@@ -32,7 +32,7 @@
 
 # ViewProfilePage
 - [X] implement follow button 
-- [ ] update friendlist count (Stefan)
+- [ ] update friendlist count [PR](https://github.com/swent-Team01/OOTD/pull/539)
 
 # Account Screen
 - [ ] cache account screen to fix loading (Clemens) [PR](https://github.com/swent-Team01/OOTD/pull/509)
